@@ -1,0 +1,8 @@
+C:\Users\owen2\source\repos\TEXT\TEXT\bin\Debug\TEXT.dll
+C:\Users\owen2\source\repos\TEXT\TEXT\bin\Debug\TEXT.pdb
+C:\Users\owen2\source\repos\TEXT\TEXT\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\owen2\source\repos\TEXT\TEXT\obj\Debug\GorillaStreak.csproj.AssemblyReference.cache
+C:\Users\owen2\source\repos\TEXT\TEXT\obj\Debug\GorillaStreak.csproj.CoreCompileInputs.cache
+C:\Users\owen2\source\repos\TEXT\TEXT\obj\Debug\GorillaS.7D7578F4.Up2Date
+C:\Users\owen2\source\repos\TEXT\TEXT\obj\Debug\TEXT.dll
+C:\Users\owen2\source\repos\TEXT\TEXT\obj\Debug\TEXT.pdb
