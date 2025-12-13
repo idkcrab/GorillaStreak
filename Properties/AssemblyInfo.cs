@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("Player ShiT")]
+[assembly: AssemblyTitle("GorillaStreak")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("HP")]
-[assembly: AssemblyProduct("Player ShiT")]
+[assembly: AssemblyProduct("GorillaStreak")]
 [assembly: AssemblyCopyright("Copyright © HP 2025")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("a526acdc-f7d8-493e-a5eb-c820787f8bde")]
+[assembly: Guid("69f4f613-045b-4c72-a74b-23b4f5be0903")]
 
 // Version information for an assembly consists of the following four values:
 //

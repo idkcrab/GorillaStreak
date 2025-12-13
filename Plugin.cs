@@ -14,7 +14,11 @@ public class GorillaStreak : BaseUnityPlugin
     private string pluginFolder;
     private string webhookFile;
     private string streakFile;
+    private string messageFile;
+
     private string webhookUrl;
+    private string customMessageTemplate;
+
     private int streakDay = 1;
     private DateTime lastPlayed;
 
@@ -23,13 +27,25 @@ public class GorillaStreak : BaseUnityPlugin
         pluginFolder = Path.Combine(Paths.PluginPath, "GorillaStreak");
         webhookFile = Path.Combine(pluginFolder, "webhook.txt");
         streakFile = Path.Combine(pluginFolder, "streak.json");
+        messageFile = Path.Combine(pluginFolder, "message.txt");
 
         Directory.CreateDirectory(pluginFolder);
 
         if (!File.Exists(webhookFile))
-            File.WriteAllText(webhookFile, "PUT_YOUR_WEBHOOK_URL_HERE");
+            File.WriteAllText(webhookFile, "replace this with your Discord webhook");
 
         webhookUrl = File.ReadAllText(webhookFile).Trim();
+
+        string defaultMessage = "You can use this, to make a custom message! Use variables like, {player} and {streak} to use the player name, and how many days. Delete this and replace with your message.";
+
+        if (!File.Exists(messageFile))
+            File.WriteAllText(messageFile, defaultMessage);
+
+        customMessageTemplate = File.ReadAllText(messageFile).Trim();
+        if (customMessageTemplate.StartsWith("//") || string.IsNullOrEmpty(customMessageTemplate))
+        {
+            customMessageTemplate = "{player} has started their streak! This is day {streak}.";
+        }
 
         LoadStreak();
         UpdateStreak();
@@ -52,7 +68,10 @@ public class GorillaStreak : BaseUnityPlugin
         if (string.IsNullOrEmpty(playerName))
             playerName = "Unknown Player";
 
-        string message = $"{playerName} Has started theyre Streak, This is day {streakDay}🔥🔥🔥";
+        string message = customMessageTemplate
+            .Replace("{player}", playerName)
+            .Replace("{streak}", streakDay.ToString());
+
         if (!string.IsNullOrEmpty(webhookUrl) && webhookUrl.StartsWith("https://"))
             SendWebhook(message).Forget();
     }
