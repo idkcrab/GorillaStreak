@@ -9,7 +9,7 @@
 # **Setup**
 **1** Launch Gorilla Tag, a folder called 'GorillaStreak' will be created here (C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\BepInEx\plugins\GorillaStreak) 
 
-**2** In the GorillaStreak Folder, there will be two files, ***webhook.txt*** and ***streak.json***
+**2** In the GorillaStreak Folder, there will be three files, ***webhook.txt***, ***streak.json***, and ***message.txt*** open the txt files for intructions.
 
 **3** Open Discord go to Integrations and create a Discord Webhook and copy and paste it into the webhook.txt file.
 
